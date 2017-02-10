@@ -2,7 +2,7 @@
 
 **Bienvenue sur la page wiki de mon app (android) Migraine pour les patients migraineux.** 
 
-<u>Pour le code, veuillez vous reporter à la [branch v0.1](https://github.com/rsuinux/Migraine/tree/v0.1) et non à la [master branch](https://github.com/rsuinux/Migraine/tree/master). Merci.</u>
+<u>Pour le code, veuillez vous reporter à la [branch v0.1](https://github.com/rsuinux/Migraine/tree/v0.1) et non à la [branche master](https://github.com/rsuinux/Migraine/tree/master). Merci.</u>
 <u>For the code, please refer to [branch v0.1](https://github.com/rsuinux/Migraine/tree/v0.1) and not to the [master branch](https://github.com/rsuinux/Migraine/tree/master). Thank you.</u>
 
 * Cette app est développée sans aide financière (mais elle n'est pas refusée).
