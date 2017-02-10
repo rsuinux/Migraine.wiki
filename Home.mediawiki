@@ -7,9 +7,10 @@
 * Cette app est déveleppée sur mon temps libre.
 
 Ce que **NE** fait **PAS** l'application:
-* Elle enregistre les données dans une base interne au téléphone, <u>ET NE L'EXPORTE PAS</u>!
-Pas de Cloud, pas de googlemachin. **Vos données sont les vôtres**.
-Malgré tout, vous pouvez les enregistrer sur la carte SD interne du téléphone pour que le prescripteur habituelle puisse analyser les données à distance.
+* <u>ELLE N'EXPORTE PAS PAS VOS DONNEES</u>!<br>
+L'application enregistre les données dans une base interne au téléphone, mais la garde sur le téléphone.
+Pas de Cloud, pas de googlemachin. <u>**Vos données sont les vôtres**</u>.<br>
+Malgré tout, vous pouvez les enregistrer sur la carte SD interne du téléphone pour que le prescripteur habituelle puisse analyser les données à distance de la consultation.
 
 Le but de l'application:
 * L'utilisateur note à chaque migraine, l'intensité de celle ci, ce qu'il prend comme traitement, un commentaire descriptif si possible (avec aura ou non, critère de déclenchement, ...).
