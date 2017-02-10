@@ -1,4 +1,4 @@
-**Welcome to the Migraine wiki!**
+<center>**Welcome to the Migraine wiki!**</center>
 
 **Bienvenue sur la page wiki de mon app (android) Migraine pour les patients migraineux.** 
 
