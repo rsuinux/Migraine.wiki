@@ -7,18 +7,18 @@
 * Cette app est déveleppée sur mon temps libre.
 
 Ce que **NE** fait **PAS** l'application:
-* <u>ELLE N'EXPORTE PAS PAS VOS DONNEES</u>!<br>
+* <u>ELLE N'EXPORTE PAS VOS DONNEES</u>!<br>
 L'application enregistre les données dans une base interne au téléphone, mais la garde sur le téléphone.
-Pas de Cloud, pas de googlemachin. <u>**Vos données sont les vôtres**</u>.<br>
-Malgré tout, vous pouvez les enregistrer sur la carte SD interne du téléphone pour que le prescripteur habituelle puisse analyser les données à distance de la consultation.
+Pas de Cloud, pas de googletruc. <u>**Vos données sont les vôtres**</u>.<br>
+Malgré tout, vous pouvez les enregistrer sur la carte SD interne du téléphone pour que le prescripteur habituel puisse analyser les données à distance de la consultation.
 
 Le but de l'application:
 * L'utilisateur note à chaque migraine, l'intensité de celle ci, ce qu'il prend comme traitement, un commentaire descriptif si possible (avec aura ou non, critère de déclenchement, ...).
-Il peut continuer à noter une intensité de douleur la date et l'heure sont noté bien sur, ou clôturer l’événement.
-on retrouve un historique des migraine et des intensités de douleur, des médicaments, .....
+Il peut continuer à noter une intensité de douleur la date et l'heure sont notés bien sur, ou clôturer l’événement.
+on retrouve un historique des migraines et des intensités de douleur, des médicaments, .....
 
 Ce qu'il reste à faire:
 
-* L'historisation (combien de migraine / jour mois...) combien de médicament(s) /jour mois...) et autres statistiques plus la mise en forme.
+* L'historisation combien de migraine (/ jour mois...) et/ou combien de médicament(s) (/jour mois...) et autres statistiques plus la mise en forme.
 * Un graphe sur les statistiques.
 
