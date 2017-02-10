@@ -7,7 +7,7 @@
 * Cette app est déveleppée sur mon temps libre.
 
 Ce que **NE** fait **PAS** l'application:
-* Elle enregistre les données dans une base interne au téléphone, ET NE L'EXPORTE PAS!
+* Elle enregistre les données dans une base interne au téléphone, <u>ET NE L'EXPORTE PAS</u>!
 Pas de Cloud, pas de googlemachin. **Vos données sont les vôtres**.
 Malgré tout, vous pouvez les enregistrer sur la carte SD interne du téléphone pour que le prescripteur habituelle puisse analyser les données à distance.
 
